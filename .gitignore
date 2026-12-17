@@ -1,0 +1,25 @@
+# Build directory
+/build/
+
+# Object files
+*.o
+*.obj
+
+# Executables
+*.exe
+*.out
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Editor configuration
+.vscode/
+
+# Temporary files
+*.tmp
+*.log
+
+# OS-generated files
+.DS_Store
