@@ -6,9 +6,9 @@ A personal calendar application written in C++20.
 
 ### v0.1 - Calendar Engine
 
-- [ ] Leap year calculation
-- [ ] Days per month calculation
-- [ ] Weekday calculation
+- [x] Leap year calculation
+- [x] Days per month calculation
+- [x] Weekday calculation
 - [ ] Monthly calendar display
 - [ ] Input validation
 
