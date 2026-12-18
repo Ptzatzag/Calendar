@@ -5,5 +5,6 @@
 void enterMonth();
 void enterYear();
 int daysInMonth(int month, int year);
+int firstDayOfMonth(int month, int year, int elapsedDays);
 
 #endif

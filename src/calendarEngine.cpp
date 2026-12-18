@@ -61,7 +61,7 @@ int daysInMonth(int month, int year)
         return days;
     case 2:
     {
-        if (days == 28 && (year % 4 == 0 && year % 100 != 0) || year % 400 == 0)
+        if ((days == 28 && (year % 4 == 0 && year % 100 != 0)) || year % 400 == 0)
         {
             days = 29;
         }
@@ -74,4 +74,17 @@ int daysInMonth(int month, int year)
 
     }
     return days;
+}
+
+
+int firstDayOfMonth(int month, int year, int elapsedDays)
+{
+    constexpr int referenceWeekDay{3};
+    
+    
+    int days{daysInMonth(month, year)};
+
+    int weekday{(referenceWeekDay + elapsedDays) % 7};
+
+    return weekday;
 }
